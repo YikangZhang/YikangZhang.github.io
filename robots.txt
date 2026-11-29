@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yikangzhang.github.io/sitemap.xml
